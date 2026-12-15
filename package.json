@@ -1,0 +1,25 @@
+{
+  "name": "apick-docx-to-pdf-batch",
+  "version": "1.0.0",
+  "description": "DOCX → PDF 일괄 변환 — 워드(.docx) 파일을 PDF 로 일괄 변환해 폴더에 저장합니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "docx-to-pdf-batch": "bin/docx-to-pdf-batch.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/docx-to-pdf-batch.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "pdf",
+    "docx"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "apick-docx-to-pdf-batch",
+  "bin": "docx-to-pdf-batch",
+  "title": "DOCX → PDF 일괄 변환",
+  "description": "워드(.docx) 파일을 PDF 로 일괄 변환해 폴더에 저장합니다.",
+  "usage": "<.docx 파일 또는 폴더...>",
+  "input": {
+    "type": "file",
+    "normalize": "none"
+  },
+  "options": [],
+  "steps": [
+    {
+      "id": "main",
+      "endpoint": "/rest/docx_to_pdf",
+      "params": {},
+      "files": {
+        "docx": "{input}"
+      },
+      "output": "binary",
+      "saveExt": "pdf",
+      "timeoutMs": 120000
+    }
+  ],
+  "columns": [
+    {
+      "name": "저장 파일",
+      "path": [
+        "저장파일"
+      ]
+    },
+    {
+      "name": "크기(bytes)",
+      "path": [
+        "파일크기"
+      ],
+      "fmt": "num"
+    }
+  ]
+}
